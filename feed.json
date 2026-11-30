@@ -1,10 +1,10 @@
 [
   {
-    "uid": "mleague-20261129",
-    "updateDate": "2026-11-29T21:23:17Z",
-    "titleText": "Mリーグ お知らせ",
-    "mainText": "昨日、11月29日はMリーグの開催はありませんでした。次回は今日、11月30日、月曜日の夜7時からの予定です。",
-    "streamUrl": "https://torufujimori600-gif.github.io/mleague-audio/audio/mleague_20261129.mp3",
+    "uid": "mleague-20261130",
+    "updateDate": "2026-11-30T21:25:15Z",
+    "titleText": "Mリーグ結果 11月30日",
+    "mainText": "11月30日のMリーグの結果です。渋谷ABEMASは松本吉弘がトップ、白鳥翔が2着で1日プラス70.6ポイント、順位は10位から8位に上がりました。",
+    "streamUrl": "https://torufujimori600-gif.github.io/mleague-audio/audio/mleague_20261130.mp3",
     "redirectionUrl": "https://m-league.jp/"
   }
 ]
