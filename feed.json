@@ -1,10 +1,10 @@
 [
   {
-    "uid": "mleague-20261220",
-    "updateDate": "2026-12-20T21:27:24Z",
-    "titleText": "Mリーグ お知らせ",
-    "mainText": "おはようございます。12月21日の朝です。昨日、12月20日はエムリーグの開催はありませんでした。次回は今日、12月21日、月曜日の夜7時からの予定です。",
-    "streamUrl": "https://torufujimori600-gif.github.io/mleague-audio/audio/mleague_20261220.mp3",
+    "uid": "mleague-20261221",
+    "updateDate": "2026-12-21T21:27:38Z",
+    "titleText": "Mリーグ結果 12月21日",
+    "mainText": "おはようございます。12月22日の朝です。昨日、12月21日のエムリーグの結果です。",
+    "streamUrl": "https://torufujimori600-gif.github.io/mleague-audio/audio/mleague_20261221.mp3",
     "redirectionUrl": "https://m-league.jp/"
   }
 ]
